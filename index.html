@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Content Section</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tabbed Content Section</h1>
+        
+        <!-- Tab Navigation -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="overview">Overview</button>
+            <button class="tab-btn" data-tab="info">Information</button>
+            <button class="tab-btn" data-tab="contact">Contact</button>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+            <!-- Overview Tab -->
+            <div class="content-pane active" id="overview">
+                <h2>Overview</h2>
+                <p>Welcome to our tabbed content section! This is the overview tab where you can find general information about our services and products. We offer a wide range of solutions tailored to meet your needs.</p>
+                <p>Our team is dedicated to providing the best possible experience for our customers. With years of industry expertise, we ensure quality and satisfaction in everything we do.</p>
+                <ul>
+                    <li> High-quality products</li>
+                    <li> Expert customer support</li>
+                    <li> Fast delivery</li>
+                    <li> Money-back guarantee</li>
+                </ul>
+            </div>
+
+            <!-- Info Tab -->
+            <div class="content-pane" id="info">
+                <h2>Information</h2>
+                <p>Here you'll find detailed information about our company, mission, and values. We believe in transparency and innovation.</p>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>📍 Location</h3>
+                        <p>123 Business Street<br>New York, NY 10001</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>⏰ Hours</h3>
+                        <p>Monday - Friday: 9am - 6pm<br>Saturday: 10am - 4pm<br>Sunday: Closed</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>📋 Services</h3>
+                        <p>Web Development<br>Mobile Apps<br>Consulting<br>Digital Marketing</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Tab -->
+            <div class="content-pane" id="contact">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us! We'd love to hear from you.</p>
+                
+                <div class="contact-info">
+                    <p><strong>📧 Email:</strong> info@example.com</p>
+                    <p><strong>📞 Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>📍 Address:</strong> 123 Business Ave, Suite 100, New York, NY 10001</p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
